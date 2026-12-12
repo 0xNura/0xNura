@@ -14,7 +14,8 @@
 ### 🧑‍💻 About Me
 
 Hi, I'm **0xNura** 👋  
-I'm an **Incident Response Analyst Apprentice** passionate about threat detection, digital forensics (DFIR), and security automation.
+I'm an **Incident Response Analyst Apprentice** passionate about threat detection, digital forensics (DFIR), and security automation. I'm always curious to understand how intrusions happen and how to spot them. Most of the repositories here are personal projects, study scripts in Python or C#, and small utilities I build to practice, experiment, and improve my workflow. 
+
 
 
 ---
