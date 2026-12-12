@@ -43,9 +43,9 @@ I'm an **Incident Response Analyst Apprentice** passionate about threat detectio
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[🔍 EmlDissect](https://github.com/0xNura/EmlDissect)** | *Command-line static .eml parser, bulk IMAP collector & IOC extraction utility in C# (.NET 8) for DFIR, phishing triage, and Threat Intelligence enrichment.* | `C#` |
-| **[🛡️ BinDissect](https://github.com/0xNura/BinDissect)** | *Command-line static Windows PE binary parser and malware triage utility in C# (.NET 8.0) with zero external dependencies.* | `C#` `.NET` |
-| **[📊 EvtxHunter](https://github.com/0xNura/EvtxHunter)** | *Cross-platform CLI Windows Event Log (.evtx) & Sysmon threat hunting utility in Python. Features Sigma-inspired MITRE ATT&CK rules, multi-stage attack chain correlation, IOC defanging, chronological incident timeline reconstruction, and JSON/CSV exports inside an isolated .venv.* | `Python` |
+| **[🔍EmlDissect](https://github.com/0xNura/EmlDissect)** | *Command-line static .eml parser, bulk IMAP collector & IOC extraction utility in C# (.NET 8) for DFIR, phishing triage, and Threat Intelligence enrichment.* | `C#` |
+| **[🛡️BinDissect](https://github.com/0xNura/BinDissect)** | *Command-line static Windows PE binary parser and malware triage utility in C# (.NET 8.0) with zero external dependencies.* | `C#` `.NET` |
+| **[📊EvtxHunter](https://github.com/0xNura/EvtxHunter)** | *Cross-platform CLI Windows Event Log (.evtx) & Sysmon threat hunting utility in Python. Features Sigma-inspired MITRE ATT&CK rules, multi-stage attack chain correlation, IOC defanging, chronological incident timeline reconstruction, and JSON/CSV exports inside an isolated .venv.* | `Python` |
 
 ---
 
